@@ -1,0 +1,13 @@
+parameter	value
+width	1024
+height	800
+nxC	100
+nyC	100
+percent_O2	0.25
+percent_Fe_inicial	0.70
+percent_Cr_inicial	0.18
+percent_Ni_inicial	0.12
+tiempo_total	200
+tiempo_medicion	1
+delta_tiempo	1
+filename	log_porcentajeO2inicial_25.0_tiempototal_100_tiempomedicion_1_<fecha_archivo>.csv
